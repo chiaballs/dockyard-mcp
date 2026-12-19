@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.chiaballs/dockyard-insurance",
+  "title": "Dockyard Insurance Directory",
+  "description": "Neutral, unlicensed directory of insurance providers and marketplaces; no advice.",
+  "version": "0.1.0",
+  "websiteUrl": "https://dockyard.dockyard-hub.workers.dev/dockyard-insurance",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://dockyard.dockyard-hub.workers.dev/dockyard-insurance/mcp"
+    }
+  ]
+}
