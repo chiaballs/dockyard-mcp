@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.chiaballs/dockyard-llc-formation",
+  "title": "Dockyard SMB Formation & Registered Agents",
+  "description": "Directory of LLC formation and registered agent services with human handoff links.",
+  "version": "0.1.0",
+  "websiteUrl": "https://dockyard.dockyard-hub.workers.dev/dockyard-llc-formation",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://dockyard.dockyard-hub.workers.dev/dockyard-llc-formation/mcp"
+    }
+  ]
+}

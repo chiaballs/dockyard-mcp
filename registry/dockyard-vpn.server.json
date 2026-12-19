@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.chiaballs/dockyard-vpn",
+  "title": "Dockyard VPN & Mobile Plans",
+  "description": "Directory of VPN services and mobile phone plans with human handoff links.",
+  "version": "0.1.0",
+  "websiteUrl": "https://dockyard.dockyard-hub.workers.dev/dockyard-vpn",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://dockyard.dockyard-hub.workers.dev/dockyard-vpn/mcp"
+    }
+  ]
+}
