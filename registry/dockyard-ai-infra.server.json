@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.chiaballs/dockyard-ai-infra",
+  "title": "Dockyard AI Compute, Sandboxes & Agent Infrastructure",
+  "description": "Directory of AI compute, sandbox, inference and agent infrastructure with human handoff links.",
+  "version": "0.1.0",
+  "websiteUrl": "https://dockyard.dockyard-hub.workers.dev/dockyard-ai-infra",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://dockyard.dockyard-hub.workers.dev/dockyard-ai-infra/mcp"
+    }
+  ]
+}

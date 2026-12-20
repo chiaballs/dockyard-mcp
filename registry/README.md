@@ -9,6 +9,7 @@ One `server.json` per Dockyard remote MCP endpoint, written for the Official MCP
 | [`dockyard-scraping.server.json`](dockyard-scraping.server.json) | `https://dockyard.dockyard-hub.workers.dev/dockyard-scraping/mcp` |
 | [`dockyard-hosting.server.json`](dockyard-hosting.server.json) | `https://dockyard.dockyard-hub.workers.dev/dockyard-hosting/mcp` |
 | [`dockyard-devtools.server.json`](dockyard-devtools.server.json) | `https://dockyard.dockyard-hub.workers.dev/dockyard-devtools/mcp` |
+| [`dockyard-ai-infra.server.json`](dockyard-ai-infra.server.json) | `https://dockyard.dockyard-hub.workers.dev/dockyard-ai-infra/mcp` |
 | [`dockyard-b2b-saas.server.json`](dockyard-b2b-saas.server.json) | `https://dockyard.dockyard-hub.workers.dev/dockyard-b2b-saas/mcp` |
 | [`dockyard-llc-formation.server.json`](dockyard-llc-formation.server.json) | `https://dockyard.dockyard-hub.workers.dev/dockyard-llc-formation/mcp` |
 | [`dockyard-vpn.server.json`](dockyard-vpn.server.json) | `https://dockyard.dockyard-hub.workers.dev/dockyard-vpn/mcp` |
