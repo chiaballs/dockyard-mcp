@@ -1,6 +1,6 @@
 # Dockyard MCP Servers
 
-**Dockyard** is a free, independent comparison directory for people and AI assistants. It publishes nine
+**Dockyard** is a free, independent comparison directory for people and AI assistants. It publishes ten
 **remote MCP endpoints** — one per vertical — that return compact, structured facts about listed providers plus
 a **human handoff link**. No API key, no sign-up, no personal information.
 
@@ -20,6 +20,7 @@ a **human handoff link**. No API key, no sign-up, no personal information.
 | Search, Web Scraping & Data APIs | `https://dockyard.dockyard-hub.workers.dev/dockyard-scraping/mcp` | [/dockyard-scraping](https://dockyard.dockyard-hub.workers.dev/dockyard-scraping) | Apify, Bright Data |
 | Web Hosting | `https://dockyard.dockyard-hub.workers.dev/dockyard-hosting/mcp` | [/dockyard-hosting](https://dockyard.dockyard-hub.workers.dev/dockyard-hosting) | Liquid Web, Cloudways, SiteGround, DigitalOcean |
 | Dev Tools & AI Productivity SaaS | `https://dockyard.dockyard-hub.workers.dev/dockyard-devtools/mcp` | [/dockyard-devtools](https://dockyard.dockyard-hub.workers.dev/dockyard-devtools) | ElevenLabs, Botpress, Devs.ai, Envato |
+| AI Compute, Sandboxes & Agent Infrastructure | `https://dockyard.dockyard-hub.workers.dev/dockyard-ai-infra/mcp` | [/dockyard-ai-infra](https://dockyard.dockyard-hub.workers.dev/dockyard-ai-infra) | Browserbase, Cloudflare Workers, DigitalOcean, E2B, RunPod, Supabase, Together AI, Vultr |
 | B2B Commerce & Ops SaaS | `https://dockyard.dockyard-hub.workers.dev/dockyard-b2b-saas/mcp` | [/dockyard-b2b-saas](https://dockyard.dockyard-hub.workers.dev/dockyard-b2b-saas) | Shopify Partners, Rippling, Deel, FreshBooks, QuickBooks |
 | SMB Formation & Registered Agents | `https://dockyard.dockyard-hub.workers.dev/dockyard-llc-formation/mcp` | [/dockyard-llc-formation](https://dockyard.dockyard-hub.workers.dev/dockyard-llc-formation) | Tailor Brands, ZenBusiness, LegalZoom |
 | VPN & Mobile Plans | `https://dockyard.dockyard-hub.workers.dev/dockyard-vpn/mcp` | [/dockyard-vpn](https://dockyard.dockyard-hub.workers.dev/dockyard-vpn) | NordVPN, Surfshark, Mint Mobile |
