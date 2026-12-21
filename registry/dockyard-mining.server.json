@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.chiaballs/dockyard-mining",
+  "title": "Dockyard Bitcoin Mining Pools & Hashrate Marketplaces",
+  "description": "Directory of Bitcoin mining pools and a hashrate rental marketplace with human handoff links.",
+  "version": "0.1.0",
+  "websiteUrl": "https://dockyard.dockyard-hub.workers.dev/dockyard-mining",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://dockyard.dockyard-hub.workers.dev/dockyard-mining/mcp"
+    }
+  ]
+}
