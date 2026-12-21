@@ -1,6 +1,6 @@
 # Dockyard MCP Servers
 
-**Dockyard** is a free, independent comparison directory for people and AI assistants. It publishes ten
+**Dockyard** is a free, independent comparison directory for people and AI assistants. It publishes twelve
 **remote MCP endpoints** — one per vertical — that return compact, structured facts about listed providers plus
 a **human handoff link**. No API key, no sign-up, no personal information.
 
@@ -26,6 +26,8 @@ a **human handoff link**. No API key, no sign-up, no personal information.
 | VPN & Mobile Plans | `https://dockyard.dockyard-hub.workers.dev/dockyard-vpn/mcp` | [/dockyard-vpn](https://dockyard.dockyard-hub.workers.dev/dockyard-vpn) | NordVPN, Surfshark, Mint Mobile |
 | Home Services | `https://dockyard.dockyard-hub.workers.dev/dockyard-home-services/mcp` | [/dockyard-home-services](https://dockyard.dockyard-hub.workers.dev/dockyard-home-services) | Thumbtack, HomeAdvisor |
 | Insurance (neutral directory) | `https://dockyard.dockyard-hub.workers.dev/dockyard-insurance/mcp` | [/dockyard-insurance](https://dockyard.dockyard-hub.workers.dev/dockyard-insurance) | ERGO NEXT Insurance, Insureon, Insurify, Simply Business, Thimble |
+| Texas Grants, Rebates & Public-Bid Alerts (neutral informational directory) | `https://dockyard.dockyard-hub.workers.dev/dockyard-tx-grants/mcp` | [/dockyard-tx-grants](https://dockyard.dockyard-hub.workers.dev/dockyard-tx-grants) | Grants.gov, SAM.gov, Texas ESBD (TxSmartBuy), Texas SECO, USDA REAP, QuickBooks Online, FreshBooks, Jobber |
+| Bitcoin Mining Pools & Hashrate Marketplaces | `https://dockyard.dockyard-hub.workers.dev/dockyard-mining/mcp` | [/dockyard-mining](https://dockyard.dockyard-hub.workers.dev/dockyard-mining) | Kryptex Pool, ViaBTC, SpiderPool, EMCD, Luxor, MiningRigRentals |
 
 Provider names and trademarks belong to their respective owners. Listings are informational and do not imply endorsement.
 
@@ -163,6 +165,8 @@ See [`skills/`](skills/) for ready-made agent skills:
   insurance and does not provide advice or recommendations. Listing order is objective (alphabetical or by interface type).
   Health, Medicare and ACA plans are not listed. Dockyard is not a licensed insurance producer, agency, or broker in any state.
   Confirm coverage, availability and terms directly with the provider.
+- **Texas grants directory notice:** The Texas Grants, Rebates & Public-Bid Alerts endpoint is a neutral informational directory only. It does not quote, offer, or contract for regulated Texas trade work (such as HVAC, electrical or plumbing), and it does not charge or take contingent or percentage finder fees from federal or state awards.
+- **Mining directory notice:** The Bitcoin Mining Pools & Hashrate Marketplaces endpoint lists factual information only and does not give investment advice. Check each provider's official site for current fees, payout terms and location restrictions.
 - **Privacy:** no accounts, no cookies, no third-party tracking scripts, and no collection of personal information.
   See https://dockyard.dockyard-hub.workers.dev/privacy
 - Pricing is not stored unless verified; check each provider's official site for current prices and terms.
