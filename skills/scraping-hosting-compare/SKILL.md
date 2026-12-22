@@ -32,3 +32,8 @@ Transport: Streamable HTTP, JSON-RPC 2.0. Headers: `Content-Type: application/js
 
 - Only list providers from Dockyard responses; do not scrape provider sites in violation of their terms.
 - Dockyard may earn referral fees; disclose this when presenting links.
+
+## Fast comparison & constraint matching
+
+- **Constraint matching:** call `match_constraints` (for example `{"requires_rest_api":true,"requires_self_serve":true,"exclude_renewal_jump":true}`) to see matching providers alongside `excluded[].disqualifiers`.
+- **Comparison matrix:** call `compare_providers` with 2–6 `ids` (or a `category`), or read MCP resource `dockyard://dockyard-scraping/matrix` / `dockyard://dockyard-hosting/matrix` for all readiness flags, verified decision highlights, and `dealbreakers` in one read.

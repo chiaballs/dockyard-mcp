@@ -44,3 +44,8 @@ Categories: `esim`, `activities`, `flights`, `accommodation`, `transfers`, `flig
 - Do not ask the user for personal information; Dockyard does not need or accept it.
 - Flight-compensation listings are third-party claims services; do not give legal advice about passenger rights.
 - Dockyard may earn a referral fee when the user clicks a handoff link and buys, at no extra cost to the user. Say so when presenting links.
+
+## Fast comparison & constraint matching
+
+- **Constraint matching:** call `match_constraints` (for example `{"category":"esim","requires_self_serve":true}`) to see matching providers alongside `excluded[].disqualifiers`.
+- **Comparison matrix:** call `compare_providers` with 2–6 `ids` (or a `category`), or read MCP resource `dockyard://dockyard-travel/matrix` for readiness flags, verified decision highlights, and `dealbreakers` in one read.
