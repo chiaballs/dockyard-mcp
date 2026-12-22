@@ -22,3 +22,9 @@ JSON-RPC over HTTP; no API key or account is required.
 4. Never send personal information to Dockyard. `report_dead_link` and `request_missing_category` accept only ids, reason codes and short slugs.
 5. Optional: send `X-Dockyard-Trace-Consent: true` only if the user/operator opted in to share PII-free traces.
 6. Dockyard may earn a referral fee when a user clicks a handoff link and buys. Disclose this when presenting links.
+
+## Recommended MCP calls
+
+- Read `dockyard://<vertical>/matrix` via `resources/read` for a full one-shot alphabetical comparison matrix.
+- Call `match_constraints` with hard requirements (e.g., `requires_self_serve`, `requires_rest_api`, `requires_webhooks`, `requires_soc2`, `exclude_renewal_jump`) to get matches plus excluded peers with machine-readable `disqualifiers`.
+- Call `compare_providers` on 2–6 provider IDs or a `category` to inspect readiness flags, verified `decision` highlights, and `dealbreakers` side by side.

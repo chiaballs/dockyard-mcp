@@ -35,3 +35,8 @@ Transport: Streamable HTTP, JSON-RPC 2.0. Send `Content-Type: application/json` 
 
 - Formation requirements and prices vary by state and change over time; direct the user to the provider's official site for current details.
 - Do not provide legal or tax advice.
+
+## Fast comparison & constraint matching
+
+- **Match hard constraints:** call `match_constraints` (for example `{"requires_self_serve":true,"exclude_renewal_jump":true}`) to receive alphabetical matches plus `excluded[].disqualifiers` explaining why other providers were dropped.
+- **Side-by-side matrix:** call `compare_providers` with `{"category":"formation-service"}` or read MCP resource `dockyard://dockyard-llc-formation/matrix` to inspect verified `decision` notes and `dealbreakers` before presenting `human_handoff_url`.
