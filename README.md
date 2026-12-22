@@ -1,6 +1,6 @@
 # Dockyard MCP Servers
 
-**Dockyard** is a free, independent comparison directory for people and AI assistants. It publishes twelve
+**Dockyard** is a free, independent comparison directory for people and AI assistants. It publishes thirteen
 **remote MCP endpoints** — one per vertical — that return compact, structured facts about listed providers plus
 a **human handoff link**. No API key, no sign-up, no personal information.
 
@@ -28,6 +28,7 @@ a **human handoff link**. No API key, no sign-up, no personal information.
 | Insurance (neutral directory) | `https://dockyard.dockyard-hub.workers.dev/dockyard-insurance/mcp` | [/dockyard-insurance](https://dockyard.dockyard-hub.workers.dev/dockyard-insurance) | ERGO NEXT Insurance, Insureon, Insurify, Simply Business, Thimble |
 | Texas Grants, Rebates & Public-Bid Alerts (neutral informational directory) | `https://dockyard.dockyard-hub.workers.dev/dockyard-tx-grants/mcp` | [/dockyard-tx-grants](https://dockyard.dockyard-hub.workers.dev/dockyard-tx-grants) | Grants.gov, SAM.gov, Texas ESBD (TxSmartBuy), Texas SECO, USDA REAP, QuickBooks Online, FreshBooks, Jobber |
 | Bitcoin Mining Pools & Hashrate Marketplaces | `https://dockyard.dockyard-hub.workers.dev/dockyard-mining/mcp` | [/dockyard-mining](https://dockyard.dockyard-hub.workers.dev/dockyard-mining) | Kryptex Pool, ViaBTC, SpiderPool, EMCD, Luxor, MiningRigRentals |
+| Workstations, Refurbished Tech & Storage | `https://dockyard.dockyard-hub.workers.dev/dockyard-hardware/mcp` | [/dockyard-hardware](https://dockyard.dockyard-hub.workers.dev/dockyard-hardware) | Dell Home & Home Office, Dell Refurbished, B&H Photo Video, Monoprice, HP Store US, eBay Refurbished |
 
 Provider names and trademarks belong to their respective owners. Listings are informational and do not imply endorsement.
 
