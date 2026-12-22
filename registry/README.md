@@ -11,9 +11,9 @@ One `server.json` per Dockyard remote MCP endpoint, written for the Official MCP
 | [`dockyard-devtools.server.json`](dockyard-devtools.server.json) | `https://dockyard.dockyard-hub.workers.dev/dockyard-devtools/mcp` |
 | [`dockyard-ai-infra.server.json`](dockyard-ai-infra.server.json) | `https://dockyard.dockyard-hub.workers.dev/dockyard-ai-infra/mcp` |
 | [`dockyard-tx-grants.server.json`](dockyard-tx-grants.server.json) | `https://dockyard.dockyard-hub.workers.dev/dockyard-tx-grants/mcp` |
-| [`dockyard-mining.server.json`](dockyard-mining.server.json) | `https://dockyard.dockyard-hub.workers.dev/dockyard-mining/mcp` |
 | [`dockyard-hardware.server.json`](dockyard-hardware.server.json) | `https://dockyard.dockyard-hub.workers.dev/dockyard-hardware/mcp` |
 | [`dockyard-3d-printing.server.json`](dockyard-3d-printing.server.json) | `https://dockyard.dockyard-hub.workers.dev/dockyard-3d-printing/mcp` |
+| [`dockyard-security.server.json`](dockyard-security.server.json) | `https://dockyard.dockyard-hub.workers.dev/dockyard-security/mcp` |
 | [`dockyard-b2b-saas.server.json`](dockyard-b2b-saas.server.json) | `https://dockyard.dockyard-hub.workers.dev/dockyard-b2b-saas/mcp` |
 | [`dockyard-llc-formation.server.json`](dockyard-llc-formation.server.json) | `https://dockyard.dockyard-hub.workers.dev/dockyard-llc-formation/mcp` |
 | [`dockyard-vpn.server.json`](dockyard-vpn.server.json) | `https://dockyard.dockyard-hub.workers.dev/dockyard-vpn/mcp` |

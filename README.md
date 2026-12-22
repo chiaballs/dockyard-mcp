@@ -18,7 +18,7 @@ a **human handoff link**. No API key, no sign-up, no personal information.
 | --- | --- | --- | --- |
 | Travel, eSIMs & Activities | `https://dockyard.dockyard-hub.workers.dev/dockyard-travel/mcp` | [/dockyard-travel](https://dockyard.dockyard-hub.workers.dev/dockyard-travel) | Airalo, Saily, Yesim, Drimsim, Klook, KKday, Tiqets, Go City, WeGoTrip, Aviasales, Welcome Pickups, AirHelp, Compensair, Booking.com, Viator, GetYourGuide |
 | Search, Web Scraping & Data APIs | `https://dockyard.dockyard-hub.workers.dev/dockyard-scraping/mcp` | [/dockyard-scraping](https://dockyard.dockyard-hub.workers.dev/dockyard-scraping) | Apify, Bright Data |
-| Web Hosting | `https://dockyard.dockyard-hub.workers.dev/dockyard-hosting/mcp` | [/dockyard-hosting](https://dockyard.dockyard-hub.workers.dev/dockyard-hosting) | Liquid Web, Cloudways, SiteGround, DigitalOcean |
+| Web Hosting | `https://dockyard.dockyard-hub.workers.dev/dockyard-hosting/mcp` | [/dockyard-hosting](https://dockyard.dockyard-hub.workers.dev/dockyard-hosting) | Liquid Web, Cloudways, SiteGround, DigitalOcean, Oracle Cloud, AWS, Google Cloud, Hetzner, Render, Fly.io, Railway, Vultr |
 | Dev Tools & AI Productivity SaaS | `https://dockyard.dockyard-hub.workers.dev/dockyard-devtools/mcp` | [/dockyard-devtools](https://dockyard.dockyard-hub.workers.dev/dockyard-devtools) | ElevenLabs, Botpress, Devs.ai, Envato, n8n, NordPass |
 | AI Compute, Sandboxes & Agent Infrastructure | `https://dockyard.dockyard-hub.workers.dev/dockyard-ai-infra/mcp` | [/dockyard-ai-infra](https://dockyard.dockyard-hub.workers.dev/dockyard-ai-infra) | Browserbase, Cloudflare Workers, DigitalOcean, E2B, RunPod, Supabase, Together AI, Vultr |
 | B2B Commerce & Ops SaaS | `https://dockyard.dockyard-hub.workers.dev/dockyard-b2b-saas/mcp` | [/dockyard-b2b-saas](https://dockyard.dockyard-hub.workers.dev/dockyard-b2b-saas) | Shopify Partners, Rippling, Deel, FreshBooks, QuickBooks |
@@ -27,8 +27,8 @@ a **human handoff link**. No API key, no sign-up, no personal information.
 | Home Services | `https://dockyard.dockyard-hub.workers.dev/dockyard-home-services/mcp` | [/dockyard-home-services](https://dockyard.dockyard-hub.workers.dev/dockyard-home-services) | Thumbtack, HomeAdvisor |
 | Insurance (neutral directory) | `https://dockyard.dockyard-hub.workers.dev/dockyard-insurance/mcp` | [/dockyard-insurance](https://dockyard.dockyard-hub.workers.dev/dockyard-insurance) | ERGO NEXT Insurance, Insureon, Insurify, Simply Business, Thimble |
 | Texas Grants, Rebates & Public-Bid Alerts (neutral informational directory) | `https://dockyard.dockyard-hub.workers.dev/dockyard-tx-grants/mcp` | [/dockyard-tx-grants](https://dockyard.dockyard-hub.workers.dev/dockyard-tx-grants) | Grants.gov, SAM.gov, Texas ESBD (TxSmartBuy), Texas SECO, USDA REAP, QuickBooks Online, FreshBooks, Jobber |
-| Bitcoin Mining Pools & Hashrate Marketplaces | `https://dockyard.dockyard-hub.workers.dev/dockyard-mining/mcp` | [/dockyard-mining](https://dockyard.dockyard-hub.workers.dev/dockyard-mining) | Kryptex Pool, ViaBTC, SpiderPool, EMCD, Luxor, MiningRigRentals |
-| Workstations, Refurbished Tech & Storage | `https://dockyard.dockyard-hub.workers.dev/dockyard-hardware/mcp` | [/dockyard-hardware](https://dockyard.dockyard-hub.workers.dev/dockyard-hardware) | Dell Home & Home Office, Dell Refurbished, B&H Photo Video, Monoprice, HP Store US, eBay Refurbished |
+| Computers, GPUs, Storage & PC Parts | `https://dockyard.dockyard-hub.workers.dev/dockyard-hardware/mcp` | [/dockyard-hardware](https://dockyard.dockyard-hub.workers.dev/dockyard-hardware) | Dell Home & Home Office, Dell Refurbished, B&H Photo Video, Monoprice, HP Store US, eBay Refurbished |
+| Antivirus & Device Security | `https://dockyard.dockyard-hub.workers.dev/dockyard-security/mcp` | [/dockyard-security](https://dockyard.dockyard-hub.workers.dev/dockyard-security) | Bitdefender, ESET, Intego, Malwarebytes |
 | 3D Printers & Maker Hardware | `https://dockyard.dockyard-hub.workers.dev/dockyard-3d-printing/mcp` | [/dockyard-3d-printing](https://dockyard.dockyard-hub.workers.dev/dockyard-3d-printing) | Anycubic, Bambu Lab, Creality, Elegoo, eSUN, Flashforge, QIDI Tech |
 
 Provider names and trademarks belong to their respective owners. Listings are informational and do not imply endorsement.
@@ -173,7 +173,6 @@ See [`skills/`](skills/) for ready-made agent skills:
   Health, Medicare and ACA plans are not listed. Dockyard is not a licensed insurance producer, agency, or broker in any state.
   Confirm coverage, availability and terms directly with the provider.
 - **Texas grants directory notice:** The Texas Grants, Rebates & Public-Bid Alerts endpoint is a neutral informational directory only. It does not quote, offer, or contract for regulated Texas trade work (such as HVAC, electrical or plumbing), and it does not charge or take contingent or percentage finder fees from federal or state awards.
-- **Mining directory notice:** The Bitcoin Mining Pools & Hashrate Marketplaces endpoint lists factual information only and does not give investment advice. Check each provider's official site for current fees, payout terms and location restrictions.
 - **Privacy:** no accounts, no cookies, no third-party tracking scripts, and no collection of personal information.
   See https://dockyard.dockyard-hub.workers.dev/privacy
 - Pricing is not stored unless verified; check each provider's official site for current prices and terms.

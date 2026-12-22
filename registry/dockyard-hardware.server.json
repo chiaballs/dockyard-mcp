@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.chiaballs/dockyard-hardware",
-  "title": "Dockyard Workstations, Refurbished Tech & Storage",
-  "description": "Directory of computer, refurbished electronics and storage retailers with human handoff links.",
-  "version": "0.1.0",
+  "title": "Dockyard Computers, GPUs, Storage & PC Parts",
+  "description": "Directory of computer, GPU, storage, memory and PC parts retailers with human handoff links.",
+  "version": "0.1.1",
   "websiteUrl": "https://dockyard.dockyard-hub.workers.dev/dockyard-hardware",
   "remotes": [
     {
